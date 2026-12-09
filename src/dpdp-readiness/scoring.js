@@ -3,7 +3,7 @@
 // quiz (browser) and the Cloudflare function so both always agree.
 //   profile: { P1: "india", P2: ["public","staff"], P3: "no", P4: "maybe" }
 //   answers: { Q1: 0, Q6: [0,2], ... }  single = option index, multi = array of option indexes
-import D from "./questions.json" with { type: "json" };
+import D from "./questions.json";
 
 export { D };
 
