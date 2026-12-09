@@ -136,7 +136,7 @@ export async function onRequestPost(context) {
     }
     
     const arrayBuffer = await pdfResponse.arrayBuffer();
-    const pdfBuffer = await Buffer.from(arrayBuffer)
+    const pdfBuffer = Buffer.from(arrayBuffer)
     const pdfBase64 = pdfBuffer.toString("base64");
     
     // const signedUrl = await uploadToS3(pdfBuffer, data.userEmail);

@@ -1,0 +1,163 @@
+---
+const title = "DPDP PDF Test";
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      padding: 40px;
+      max-width: 500px;
+      width: 100%;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    p.hint {
+      color: #666;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      color: #555;
+      font-weight: 500;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #e0e0e0;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: #667eea;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    #result {
+      margin-top: 20px;
+      padding: 12px;
+      border-radius: 5px;
+      font-size: 14px;
+      white-space: pre-wrap;
+      word-break: break-word;
+      display: none;
+    }
+
+    #result.ok {
+      display: block;
+      background: #ecfdf3;
+      color: #05603a;
+    }
+
+    #result.error {
+      display: block;
+      background: #fdecec;
+      color: #b42318;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>{title}</h1>
+    <p class="hint">Sends a sample DPDP readiness PDF to the email below.</p>
+    <form id="testForm">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <button type="submit">Send test PDF</button>
+    </form>
+    <div id="result"></div>
+  </div>
+
+  <script>
+    const form = document.getElementById('testForm');
+    const result = document.getElementById('result');
+    const button = form.querySelector('button');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      button.disabled = true;
+      button.textContent = 'Sending...';
+      result.className = '';
+
+      try {
+        const response = await fetch('/dpdp-pdf-test', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: form.name.value, email: form.email.value })
+        });
+        const data = await response.json().catch(() => ({}));
+        result.textContent = response.ok
+          ? `Sent. PDF size: ${data.pdfBytes} bytes, sample score: ${data.overall}%.`
+          : `Error ${response.status}: ${data.error || ''}\n${data.detail || ''}`;
+        result.className = response.ok ? 'ok' : 'error';
+      } catch (err) {
+        result.textContent = `Request failed: ${err.message}`;
+        result.className = 'error';
+      } finally {
+        button.disabled = false;
+        button.textContent = 'Send test PDF';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,717 @@
+{
+  "title": "DPDP Readiness Assessment",
+  "version": "v3",
+  "updated": "4 December 2026",
+  "law": "Digital Personal Data Protection Act, 2023 and DPDP Rules, 2025",
+  "banner": "Most DPDP duties (notice, consent, security, breach reporting, deletion, children's data and rights) apply from 13 May 2027. Consent Manager rules have applied since 13 November 2026.",
+  "disclaimer": "This check is a quick self-assessment, not legal advice. Talk to a lawyer before making compliance decisions.",
+  "scoring": {
+    "formula": "Points earned ÷ maximum points for the scored questions shown × 100, rounded to a whole number.",
+    "tickAll": "Each tick earns its share. \"None of these / Not sure\" clears the other ticks.",
+    "redFlag": {
+      "questions": [
+        "Q7",
+        "Q8"
+      ],
+      "below": 0.5,
+      "title": "High-penalty gap",
+      "text": "Security and breach reporting carry the largest DPDP penalties, up to ₹250 crore and ₹200 crore. Fix these first, whatever your total score."
+    },
+    "gapOrder": "Lowest-scoring, highest-weight questions first."
+  },
+  "bands": [
+    {
+      "min": 80,
+      "label": "Well prepared",
+      "tone": "good",
+      "text": "Most DPDP basics are in place. Keep your records current, test your processes, and review everything once a year."
+    },
+    {
+      "min": 50,
+      "label": "Gaps to close",
+      "tone": "ok",
+      "text": "Good foundations, but some duties are missing or done informally. Close the gaps below before 13 May 2027."
+    },
+    {
+      "min": 0,
+      "label": "At risk",
+      "tone": "bad",
+      "text": "Many DPDP duties are not covered yet. Start with your data list, a clear privacy notice and security basics."
+    }
+  ],
+  "cards": [
+    {
+      "id": "overall",
+      "chip": "Combined score",
+      "name": "Overall readiness",
+      "caption": "All scored questions"
+    },
+    {
+      "id": "high",
+      "chip": "High-penalty areas",
+      "name": "Security, breaches and children",
+      "caption": "Penalties up to ₹250 crore",
+      "questions": [
+        "Q7",
+        "Q8",
+        "Q11"
+      ]
+    },
+    {
+      "id": "core",
+      "chip": "Core duties",
+      "name": "Notice, consent, rights and more",
+      "caption": "Data list, notice, consent, rights, vendors, deletion, ownership"
+    }
+  ],
+  "notes": {
+    "none": "DPDP likely doesn't apply to you. Check again if you start serving people in India.",
+    "partial": "Section 17(1)(d) exempts most DPDP duties for this kind of work. You still must keep data secure (Section 8(5)) and stay responsible for your vendors (Section 8(1)). Your foreign clients will also expect GDPR-style terms.",
+    "partialStaff": "Your own staff in India are covered by the full Act, so we also ask the employee questions.",
+    "employees": "You can use employee data for employment purposes without consent under Section 7(i). You still need to keep it secure, delete it on time and have a privacy owner. Using employee data for anything outside work, like marketing, still needs consent.",
+    "exemption": "The Fourth Schedule partly exempts schools, healthcare providers and childcare centres when they use children's data for their core work, such as teaching, treatment or keeping children safe. Other uses, like marketing, still need parent consent.",
+    "sdfInfo": "Information only: these duties apply once the government names a business a Significant Data Fiduciary, so this question doesn't change your score."
+  },
+  "ownData": {
+    "title": "Talk to us about your gaps",
+    "notice": "We'll use your name, work email and company only to contact you about this assessment. We keep your answers for 12 months, then delete them. You can withdraw your consent at any time by writing to us.",
+    "consent": "I agree that Improwised can contact me about my results.",
+    "demo": "Demo only: nothing was sent."
+  },
+  "areas": [
+    {
+      "id": "data",
+      "name": "Know your data"
+    },
+    {
+      "id": "consent",
+      "name": "Notice and consent"
+    },
+    {
+      "id": "rights",
+      "name": "People's rights"
+    },
+    {
+      "id": "security",
+      "name": "Security"
+    },
+    {
+      "id": "breach",
+      "name": "Data breaches"
+    },
+    {
+      "id": "vendors",
+      "name": "Vendors"
+    },
+    {
+      "id": "retention",
+      "name": "Retention and deletion"
+    },
+    {
+      "id": "children",
+      "name": "Children's data"
+    },
+    {
+      "id": "owner",
+      "name": "Ownership"
+    },
+    {
+      "id": "sdf",
+      "name": "Large-scale or sensitive data"
+    }
+  ],
+  "rules": {
+    "full": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4",
+      "Q5",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q11",
+      "Q12"
+    ],
+    "partial": [
+      "Q1",
+      "Q7",
+      "Q9",
+      "Q12"
+    ],
+    "employeeSet": [
+      "Q1",
+      "Q2",
+      "Q6",
+      "Q7",
+      "Q8",
+      "Q9",
+      "Q10",
+      "Q12"
+    ],
+    "employeesOnlyHides": [
+      "Q3",
+      "Q4",
+      "Q5"
+    ],
+    "table": [
+      [
+        "P1: India data, outside India but serving India, or Not sure",
+        "Full check: Q1 to Q12"
+      ],
+      [
+        "P1: only foreign clients' data",
+        "Partial check: Q1, Q7, Q9 and Q12, with the Section 17(1)(d) note"
+      ],
+      [
+        "P1: only foreign clients' data, and P2 includes employees",
+        "Also the employee questions: Q1, Q2, Q6 to Q10 and Q12"
+      ],
+      [
+        "P1: None of these",
+        "No questions: \"DPDP likely doesn't apply\""
+      ],
+      [
+        "P2: only employees (full check)",
+        "Hide Q3, Q4 and Q5 (Q2 stays), with the Section 7(i) note"
+      ],
+      [
+        "P3: No, we only serve adults",
+        "Hide Q11. Q11 is only part of the full check"
+      ],
+      [
+        "P3: school, hospital, clinic or childcare",
+        "Show Q11 with the Fourth Schedule exemption note"
+      ],
+      [
+        "P4: We have been named an SDF",
+        "Q13 shown and scored"
+      ],
+      [
+        "P4: We might be / Not sure",
+        "Q13 shown as information only, not scored"
+      ],
+      [
+        "P4: No",
+        "Q13 hidden. Also hidden on the partial check without employees (Section 17(1)(d))"
+      ]
+    ]
+  },
+  "profile": [
+    {
+      "id": "P1",
+      "type": "single",
+      "q": "Where is your business, and whose data do you process?",
+      "hint": "Personal data is anything that can identify a person, like a name, phone number, email, address, photo, Aadhaar number or order history. DPDP covers data held in digital form, or paper records you later digitise.",
+      "options": [
+        {
+          "id": "india",
+          "t": "We're in India and handle data of people in India",
+          "effect": "Full check"
+        },
+        {
+          "id": "abroad",
+          "t": "We're outside India but offer goods or services to people in India",
+          "effect": "Full check"
+        },
+        {
+          "id": "foreign",
+          "t": "We're in India but only process data of people outside India, under contracts with foreign clients",
+          "effect": "Partial check: Q1, Q7, Q9 and Q12, with the Section 17(1)(d) note"
+        },
+        {
+          "id": "none",
+          "t": "None of these",
+          "effect": "End: \"DPDP likely doesn't apply to you.\""
+        },
+        {
+          "id": "unsure",
+          "t": "Not sure",
+          "effect": "Full check"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "type": "multi",
+      "q": "Whose personal data do you handle? Tick all that apply.",
+      "options": [
+        {
+          "id": "public",
+          "t": "Customers, users or members of the public",
+          "effect": "Full check"
+        },
+        {
+          "id": "staff",
+          "t": "Our own employees and job applicants",
+          "effect": "If only this is ticked: hide Q3 to Q5 (Q2 stays), with the Section 7(i) note"
+        },
+        {
+          "id": "b2b",
+          "t": "Contacts at other businesses (vendors, B2B leads)",
+          "effect": "Full check"
+        }
+      ]
+    },
+    {
+      "id": "P3",
+      "type": "single",
+      "q": "Could any of your users be under 18?",
+      "hint": "Under DPDP, anyone below 18 is a child. For example, a learning app, a game, or an online shop that students can sign up to.",
+      "options": [
+        {
+          "id": "yes",
+          "t": "Yes",
+          "effect": "Show Q11"
+        },
+        {
+          "id": "exempt",
+          "t": "We're a school, hospital, clinic or childcare provider",
+          "effect": "Show Q11 with the exemption note"
+        },
+        {
+          "id": "no",
+          "t": "No, we only serve adults and we check this",
+          "effect": "Skip Q11"
+        },
+        {
+          "id": "unsure",
+          "t": "Not sure",
+          "effect": "Show Q11"
+        }
+      ]
+    },
+    {
+      "id": "P4",
+      "type": "single",
+      "q": "Do you process personal data at a very large scale, or of a sensitive kind?",
+      "hint": "For example, millions of users, or health, financial, location or children's data at scale. The government can name such businesses \"Significant Data Fiduciaries\", with extra duties.",
+      "options": [
+        {
+          "id": "named",
+          "t": "We have been named a Significant Data Fiduciary",
+          "effect": "Show Q13 (scored)"
+        },
+        {
+          "id": "maybe",
+          "t": "We might be: we're large or handle sensitive data",
+          "effect": "Show Q13 as information only, not scored"
+        },
+        {
+          "id": "no",
+          "t": "No",
+          "effect": "Skip Q13"
+        },
+        {
+          "id": "unsure",
+          "t": "Not sure",
+          "effect": "Show Q13 as information only, not scored"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q1",
+      "area": "data",
+      "weight": 2,
+      "type": "single",
+      "q": "Do you have a list of the personal data you collect and where it is stored?",
+      "hint": "A simple sheet is enough. For example: \"Phone number, taken at sign-up, stored in our database and in our SMS tool.\"",
+      "options": [
+        {
+          "t": "Yes, a full list that we keep updated",
+          "s": 1
+        },
+        {
+          "t": "Yes, but it's old or only covers some systems",
+          "s": 0.6
+        },
+        {
+          "t": "It's only in a few people's heads",
+          "s": 0.2
+        },
+        {
+          "t": "No / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "You can't protect, explain or delete data you don't know you have. Almost every DPDP duty depends on this list.",
+      "fix": "Make a simple data map: what you collect, why, where it's stored, how long you keep it, and which vendors can see it.",
+      "ref": "Supports Sections 4, 5 and 8"
+    },
+    {
+      "id": "Q2",
+      "area": "consent",
+      "weight": 2,
+      "type": "single",
+      "q": "Do people see a clear privacy notice before you collect their data?",
+      "hint": "A short note in plain words: what you collect, why, and how to withdraw consent or complain. It should appear at sign-up, not be hidden in your Terms. Users can ask for it in English or in any of the 22 languages in the Eighth Schedule of the Constitution.",
+      "options": [
+        {
+          "t": "Yes, and we've also told users who joined before the law (or we had none)",
+          "s": 1
+        },
+        {
+          "t": "Yes, but only for new users",
+          "s": 0.7
+        },
+        {
+          "t": "We only have a long privacy policy page",
+          "s": 0.4
+        },
+        {
+          "t": "It's inside our Terms, or we have none",
+          "s": 0
+        }
+      ],
+      "why": "People must be told clearly what is collected and why before they agree. People whose data you collected before the law came in must also get a notice.",
+      "fix": "Write a short notice that lists each type of data next to its purpose, with links to withdraw consent, use their rights, and complain to the Data Protection Board. Send it to existing users too.",
+      "ref": "Section 5, Rule 3"
+    },
+    {
+      "id": "Q3",
+      "area": "consent",
+      "weight": 2,
+      "type": "single",
+      "q": "How do people give consent to your data use?",
+      "hint": "Good: an empty checkbox, \"Send me offers on WhatsApp\", that the user ticks. Not good: a box that is already ticked. You don't need consent for some uses, like processing a purchase the customer asked for, or uses a law requires.",
+      "options": [
+        {
+          "t": "They tick an empty box or click \"I agree\" for each purpose",
+          "s": 1
+        },
+        {
+          "t": "One \"I agree\" covers everything",
+          "s": 0.3
+        },
+        {
+          "t": "Pre-ticked boxes, or \"by using this site you agree\"",
+          "s": 0.1
+        },
+        {
+          "t": "We don't ask / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "Consent has to be free, specific and given by a clear action. A pre-ticked box or silence doesn't count, and one bundled \"I agree\" is unlikely to count as specific.",
+      "fix": "Ask separately for each optional use, like marketing or analytics. Never pre-tick boxes, and don't make the service depend on agreeing to things it doesn't need. If adults with a lawful guardian use your service, get the guardian's consent.",
+      "ref": "Sections 6(1) and 7"
+    },
+    {
+      "id": "Q4",
+      "area": "consent",
+      "weight": 2,
+      "type": "single",
+      "q": "Can people withdraw consent as easily as they gave it?",
+      "hint": "If they agreed with one click, they should be able to say no with one click in their settings, not by emailing support and waiting a week.",
+      "options": [
+        {
+          "t": "Yes, one click in settings, and we stop using the data",
+          "s": 1
+        },
+        {
+          "t": "Yes, but only by email or phone",
+          "s": 0.5
+        },
+        {
+          "t": "Only by deleting their whole account",
+          "s": 0.2
+        },
+        {
+          "t": "There's no way to withdraw / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "Withdrawing must be as easy as agreeing. After that, both you and your vendors have to stop using the data.",
+      "fix": "Add a privacy settings page with simple on/off switches, and make sure the change reaches your vendors too.",
+      "ref": "Section 6(4) and 6(6)"
+    },
+    {
+      "id": "Q5",
+      "area": "consent",
+      "weight": 2,
+      "type": "single",
+      "q": "Do you keep a record of who agreed to what, and when?",
+      "hint": "For example: \"User 1023 agreed to marketing emails on 12 March 2026, notice version 2, withdrew on 3 May.\" Some businesses use a registered Consent Manager to keep and share these records. Consent Manager rules have applied since 13 November 2026.",
+      "options": [
+        {
+          "t": "Yes, with the date, the purpose and the notice version",
+          "s": 1
+        },
+        {
+          "t": "Only a yes/no flag in our database",
+          "s": 0.5
+        },
+        {
+          "t": "No records / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "If someone complains, the business must prove that consent was given properly. Without a record, there's no proof.",
+      "fix": "Keep a consent log with who agreed, to what, when, which notice they saw, and when they withdrew.",
+      "ref": "Section 6(7) to 6(10), Rule 4"
+    },
+    {
+      "id": "Q6",
+      "area": "rights",
+      "weight": 2,
+      "type": "multi",
+      "q": "Which of these can people do today? Tick all that apply.",
+      "hint": "Think of a customer asking: \"What do you have on me, and who did you share it with? Please fix my address. Please delete my data.\"",
+      "options": [
+        {
+          "t": "See a summary of their data and who it was shared with",
+          "s": 1
+        },
+        {
+          "t": "Correct or update their data",
+          "s": 1
+        },
+        {
+          "t": "Ask for their data to be deleted",
+          "s": 1
+        },
+        {
+          "t": "Name someone to act for them if they die or can't",
+          "s": 1
+        },
+        {
+          "t": "Complain to you and get a reply within 90 days",
+          "s": 1
+        },
+        {
+          "t": "None of these / Not sure",
+          "s": 0,
+          "none": true
+        }
+      ],
+      "why": "DPDP gives people the right to see, correct and delete their data, to name a nominee, and to complain. People must use your complaint process before they can go to the Data Protection Board, so a working one keeps disputes with you.",
+      "fix": "Publish on your website or app how to use each right, add a request form or in-app option for each, and give one person the job of answering within 90 days.",
+      "ref": "Sections 11 to 14, Rule 14"
+    },
+    {
+      "id": "Q7",
+      "area": "security",
+      "weight": 3,
+      "type": "multi",
+      "q": "Which of these security steps do you have? Tick all that apply.",
+      "hint": "For example: HTTPS on the website, an encrypted database, a separate login for each staff member, access logs kept for a year, and nightly backups you've tested.",
+      "options": [
+        {
+          "t": "Data encrypted, masked or tokenised when sent (HTTPS) and when stored",
+          "s": 1
+        },
+        {
+          "t": "Each staff member has their own login and sees only what they need",
+          "s": 1
+        },
+        {
+          "t": "Two-step login (MFA) for staff",
+          "s": 1
+        },
+        {
+          "t": "We log who opens personal data, watch for unusual access, and keep logs for at least 1 year",
+          "s": 1
+        },
+        {
+          "t": "Regular backups that we've test-restored",
+          "s": 1
+        },
+        {
+          "t": "A written security policy, and staff are trained on it",
+          "s": 1
+        },
+        {
+          "t": "None of these / Not sure",
+          "s": 0,
+          "none": true
+        }
+      ],
+      "why": "Weak security carries the biggest DPDP penalty, up to ₹250 crore. Rule 6 lists safeguards such as encryption or masking, access control, logging and monitoring, backups, and security terms in vendor contracts. MFA isn't named in the Rules, but it's the simplest way to make access control real.",
+      "fix": "Turn on encryption, give everyone their own login with only the access they need, require MFA, keep access logs for 12 months and review them, test a backup restore, and write down your security rules.",
+      "ref": "Section 8(5), Rule 6"
+    },
+    {
+      "id": "Q8",
+      "area": "breach",
+      "weight": 3,
+      "type": "single",
+      "q": "If personal data leaks, could you tell the affected people and the Data Protection Board straight away, and send the Board a full report within 72 hours?",
+      "hint": "For example, a one-page plan with who to call, how to stop the leak, and ready-made messages for users and the Board. Many cyber incidents must also be reported to CERT-In within 6 hours.",
+      "options": [
+        {
+          "t": "Yes, a written plan with owners and ready messages, and we've practised it",
+          "s": 1
+        },
+        {
+          "t": "We have a plan, but haven't practised it",
+          "s": 0.5
+        },
+        {
+          "t": "No plan, we'd work it out on the day",
+          "s": 0.1
+        },
+        {
+          "t": "We didn't know we had to / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "After any breach, however small, the affected people and the Board must be told without delay. The Board must then get a detailed report within 72 hours. Missing this can cost up to ₹200 crore, on top of any penalty for the breach itself.",
+      "fix": "Write a breach response plan with named owners. Prepare messages for users, the Board and CERT-In, and run a short practice twice a year.",
+      "ref": "Section 8(6), Rule 7"
+    },
+    {
+      "id": "Q9",
+      "area": "vendors",
+      "weight": 2,
+      "type": "single",
+      "q": "Do vendors who handle your users' data have a contract that covers data protection?",
+      "hint": "Vendors include cloud hosting, email and SMS tools, CRM, payroll and analytics. The contract should say they keep data safe, tell you quickly about breaches, delete data when you ask, and where in the world they store it.",
+      "options": [
+        {
+          "t": "Yes, every vendor, with security, breach and deletion terms",
+          "s": 1
+        },
+        {
+          "t": "Only our main vendors",
+          "s": 0.5
+        },
+        {
+          "t": "We accepted their standard terms without checking",
+          "s": 0.2
+        },
+        {
+          "t": "No / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "You stay responsible even when a vendor handles the data for you, and Rule 6 expects security terms in vendor contracts. Data can go abroad, except to countries the government restricts, so you need to know where it goes.",
+      "fix": "List every vendor that touches personal data, note the country it stores data in, and sign a data processing agreement with each one.",
+      "ref": "Sections 8(1), 8(2) and 16, Rules 6 and 15"
+    },
+    {
+      "id": "Q10",
+      "area": "retention",
+      "weight": 2,
+      "type": "single",
+      "q": "Do you have set time limits for keeping personal data, and delete it everywhere when they run out?",
+      "hint": "For example, when a customer closes their account, stop using their data. Keep the records and logs locked away for at least 1 year, as the Rules require, then delete them everywhere: the database, spreadsheets and vendor tools, unless another law says to keep them longer, like tax records.",
+      "options": [
+        {
+          "t": "Yes, written time limits (with at least 1 year for logs), applied across all systems and vendors",
+          "s": 1
+        },
+        {
+          "t": "We delete, but only from our main system",
+          "s": 0.5
+        },
+        {
+          "t": "We have no time limits: we delete at once, or keep data forever",
+          "s": 0.1
+        },
+        {
+          "t": "Not sure",
+          "s": 0
+        }
+      ],
+      "why": "Data must be erased once its purpose is over or consent is withdrawn. But Rule 8(3) also requires you to keep the personal data, traffic data and logs of any processing for at least 1 year first. Deleting too early breaks the Rules, and so does keeping data forever.",
+      "fix": "Write down how long you keep each type of data and why, with a 1-year minimum for processing logs. Set up automatic deletion that covers vendors and copies. Large e-commerce, gaming and social media platforms must also delete data after 3 years of inactivity, and warn users 48 hours before.",
+      "ref": "Section 8(7), Rule 8"
+    },
+    {
+      "id": "Q11",
+      "area": "children",
+      "weight": 3,
+      "type": "single",
+      "q": "For users under 18, do you get a parent's verified consent and avoid tracking and targeted ads?",
+      "hint": "For example, sign-up asks for date of birth. For anyone under 18, a parent confirms using verified details, and ad and tracking tools are switched off for that account. The same parent-style consent applies to adults with a disability who have a lawful guardian.",
+      "options": [
+        {
+          "t": "Yes, verified parent consent and no tracking or ads",
+          "s": 1
+        },
+        {
+          "t": "We ask age, but don't check with a parent, or tracking still runs",
+          "s": 0.4
+        },
+        {
+          "t": "Only an \"Are you 18+?\" checkbox",
+          "s": 0.1
+        },
+        {
+          "t": "No checks / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "A child's data needs verifiable consent from a parent, and tracking or targeted ads aimed at children are not allowed. Breaking these rules can cost up to ₹200 crore.",
+      "fix": "Add an age check and a parent consent step, switch off ad and tracking tools for child accounts, and handle guardian consent for adults with disabilities the same way.",
+      "ref": "Section 9, Rules 10 to 12"
+    },
+    {
+      "id": "Q12",
+      "area": "owner",
+      "weight": 2,
+      "type": "single",
+      "q": "Is one person or team clearly responsible for data protection?",
+      "hint": "For example, a named privacy lead whose business contact details are on your website and app, and in every reply to a privacy request.",
+      "options": [
+        {
+          "t": "Yes, a named owner, with contact details published",
+          "s": 1
+        },
+        {
+          "t": "Someone handles it alongside their main job",
+          "s": 0.5
+        },
+        {
+          "t": "It's loosely shared between teams",
+          "s": 0.2
+        },
+        {
+          "t": "No one / Not sure",
+          "s": 0
+        }
+      ],
+      "why": "The law asks for a contact person people can reach with privacy questions. A formal Data Protection Officer is only required for Significant Data Fiduciaries, but without a clear owner the work tends to stall.",
+      "fix": "Name a privacy owner, put their business contact on your website and app, and give them time to do the job.",
+      "ref": "Section 8(9), Rule 9"
+    },
+    {
+      "id": "Q13",
+      "area": "sdf",
+      "weight": 2,
+      "type": "multi",
+      "q": "If you could be named a Significant Data Fiduciary, which of these do you have? Tick all that apply.",
+      "hint": "The government names Significant Data Fiduciaries based on how much data, and how sensitive. Being named brings extra duties, even if you're compliant otherwise.",
+      "options": [
+        {
+          "t": "A Data Protection Officer based in India, who reports to the board",
+          "s": 1
+        },
+        {
+          "t": "An independent data auditor",
+          "s": 1
+        },
+        {
+          "t": "A data protection impact assessment and audit every 12 months",
+          "s": 1
+        },
+        {
+          "t": "Checks that our algorithms and software don't put people's rights at risk",
+          "s": 1
+        },
+        {
+          "t": "None of these / Not sure",
+          "s": 0,
+          "none": true
+        }
+      ],
+      "why": "Significant Data Fiduciaries carry extra duties, and missing them can cost up to ₹150 crore. The government may also require some of their data to stay in India.",
+      "fix": "Appoint a Data Protection Officer in India and an independent auditor, plan a yearly impact assessment and audit, and review how your algorithms use personal data.",
+      "ref": "Section 10, Rule 13"
+    }
+  ]
+}
